@@ -1,0 +1,26 @@
+# Compiled files
+*.o
+*.out
+*.exe
+*.class
+
+# Build directories
+build/
+bin/
+target/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Temporary files
+*.tmp
+*.log
