@@ -40,3 +40,19 @@ See [PROGRESS.md](PROGRESS.md).
 ## Roadmap
 
 See [ROADMAP.md](ROADMAP.md).
+
+## Learning Management
+
+- [Master Roadmap](ROADMAP.md)
+- [Progress Dashboard](PROGRESS.md)
+- [Learning Methodology](METHODOLOGY.md)
+- [Problem Tracker](tracking/problems.csv)
+- [Daily Learning Logs](tracking/daily/)
+- [Weekly Reviews](tracking/weekly/)
+- [Monthly Reviews](tracking/monthly/)
+- [Revision Schedule](tracking/revisions/schedule.csv)
+
+## Learning Templates
+
+- [Daily Learning Log](templates/DAILY_LOG.md)
+- [Weekly Review](templates/WEEKLY_REVIEW.md)
